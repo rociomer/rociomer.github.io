@@ -3,6 +3,9 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "Bio"
+    url: /bio/
+
   - title: "CV"
     url: /cv/
 
