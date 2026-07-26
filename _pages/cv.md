@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-You can download a copy of my CV [here](/files/26-04-12 - RMO CV.pdf). *Last updated:* 26-04-12.
+You can download a copy of my CV [here](/files/27-07-26 - RMO CV.pdf). *Last updated:* 27-07-26.
 
 ## Education
 * PhD in Chemistry, *University of California, Berkeley*, **2018**
