@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Rocío Mercado Oropeza"
 title_separator          : "-"
 name                     : &name "Rocío Mercado Oropeza"
-description              : &description "my personal site"
+description              : &description "Dr. Rocío Mercado Oropeza — Assistant Professor at Chalmers leading AIME. Research in AI for science (AI4Science), machine learning for molecules, and generative AI for drug discovery."
 url                      : https://rociomer.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "rociomer/rociomer.github.io"
@@ -50,6 +50,31 @@ bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :
 
+# Research keywords — drives the schema.org Person `knowsAbout` structured data
+# and the <meta name="keywords"> tag (both emitted in _includes/seo.html).
+# Order matters: front-load your strongest / most-searched terms.
+job_title                : "Assistant Professor"
+affiliation_name         : "Chalmers University of Technology"
+affiliation_url          : "https://www.chalmers.se/en/departments/cse/research/dsai/Pages/default.aspx"
+research_keywords:
+  - "AI for science (AI4Science)"
+  - "Machine learning for molecules"
+  - "AI for molecules"
+  - "Generative AI for molecular design"
+  - "Deep generative models for molecules"
+  - "De novo molecular design"
+  - "Small molecule drug discovery"
+  - "Graph neural networks for molecules"
+  - "Reinforcement learning for molecular design"
+  - "Molecular representation learning"
+  - "Molecular property prediction"
+  - "Cheminformatics"
+  - "Computational chemistry"
+  - "Materials discovery"
+  - "Metal-organic frameworks (MOFs)"
+  - "Carbon capture"
+  - "Molecular simulation"
+
 # Social Sharing
 twitter:
   username               : &twitter
@@ -64,9 +89,11 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  "custom" # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
+  cloudflare:
+    token                :  # paste your Cloudflare Web Analytics beacon token here (see _includes/analytics-providers/custom.html). Until set, no analytics loads.
 
 
 # Site Author

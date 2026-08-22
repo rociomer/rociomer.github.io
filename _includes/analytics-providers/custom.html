@@ -1,3 +1,7 @@
 <!-- start custom analytics snippet -->
-
+{% if site.analytics.cloudflare.token %}
+  <!-- Cloudflare Web Analytics (cookieless, privacy-friendly) -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.analytics.cloudflare.token }}"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+{% endif %}
 <!-- end custom analytics snippet -->

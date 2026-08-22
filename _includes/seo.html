@@ -136,4 +136,27 @@
 {% if site.yandex_site_verification %}
   <meta name="yandex-verification" content="{{ site.yandex_site_verification }}">
 {% endif %}
+
+{% if site.research_keywords %}
+  <meta name="keywords" content="{{ page.keywords | default: site.research_keywords | join: ', ' | escape_once }}">
+
+  {% capture same_as_raw %}{% if site.author.googlescholar %}{{ site.author.googlescholar }}|||{% endif %}{% if site.author.github %}https://github.com/{{ site.author.github }}|||{% endif %}{% if site.author.orcid %}{{ site.author.orcid }}|||{% endif %}{% if site.author.bluesky %}https://bsky.app/profile/{{ site.author.bluesky }}|||{% endif %}{% if site.author.linkedin %}https://www.linkedin.com/in/{{ site.author.linkedin }}|||{% endif %}{% endcapture %}
+  {% assign same_as_arr = same_as_raw | split: "|||" %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.author.name | default: site.name | jsonify }},
+      "url": {{ seo_url | jsonify }},
+      {% if site.job_title %}"jobTitle": {{ site.job_title | jsonify }},{% endif %}
+      {% if site.affiliation_name %}"affiliation": {
+        "@type": "Organization",
+        "name": {{ site.affiliation_name | jsonify }}{% if site.affiliation_url %},
+        "url": {{ site.affiliation_url | jsonify }}{% endif %}
+      },{% endif %}
+      "sameAs": {{ same_as_arr | jsonify }},
+      "knowsAbout": {{ site.research_keywords | jsonify }}
+    }
+  </script>
+{% endif %}
 <!-- end SEO -->
