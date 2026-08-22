@@ -93,7 +93,7 @@ analytics:
   google:
     tracking_id          :
   cloudflare:
-    token                :  # paste your Cloudflare Web Analytics beacon token here (see _includes/analytics-providers/custom.html). Until set, no analytics loads.
+    token                :  bd8e372e88a74bc79ccf1f0d7f051c26
 
 
 # Site Author
