@@ -19,8 +19,8 @@ Right-click (or long-press on mobile) and select "Save image as" to download.
 
 **Long profile**
 
-[![Long profile photo](/images/23-05-15 - Mercado Long Profile.jpg)](/images/23-05-15 - Mercado Long Profile.jpg)
+[![Long profile photo](/images/26 - Profile 1.jpeg)](/images/26 - Profile 1.jpeg)
 
 **Square profile**
 
-[![Square profile photo](/images/23-05-15 - Mercado Square Profile.jpg)](/images/23-05-15 - Mercado Square Profile.jpg)
+[![Square profile photo](/images/26 - Profile 1 Semi-Square.jpeg)](/images/26 - Profile 1 Semi-Square.jpeg)
