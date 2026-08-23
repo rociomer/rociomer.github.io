@@ -17,7 +17,7 @@ If you need a photo of me for advertising an upcoming talk, you can use one of t
 
 Right-click (or long-press on mobile) and select "Save image as" to download.
 
-[![Long profile photo](/images/26 - Profile 1.jpeg)](/images/26 - Profile 1.jpeg)
+<a href="/images/26 - Profile 1.jpeg"><img src="/images/26 - Profile 1.jpeg" alt="Profile photo 1" style="max-width: 300px; width: 100%; height: auto;"></a>
 
-[![Long profile photo](/images/26 - Profile 3.jpeg)](/images/26 - Profile 3.jpeg)
+<a href="/images/26 - Profile 3.jpeg"><img src="/images/26 - Profile 3.jpeg" alt="Profile photo 3" style="max-width: 300px; width: 100%; height: auto;"></a>
 
