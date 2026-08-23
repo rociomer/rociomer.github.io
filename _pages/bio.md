@@ -19,5 +19,7 @@ Right-click (or long-press on mobile) and select "Save image as" to download.
 
 <a href="/images/26 - Profile 1.jpeg"><img src="/images/26 - Profile 1.jpeg" alt="Profile photo 1" style="max-width: 300px; width: 100%; height: auto;"></a>
 
+<a href="/images/26 - Profile 2.jpeg"><img src="/images/26 - Profile 2.jpeg" alt="Profile photo 1" style="max-width: 300px; width: 100%; height: auto;"></a>
+
 <a href="/images/26 - Profile 3.jpeg"><img src="/images/26 - Profile 3.jpeg" alt="Profile photo 3" style="max-width: 300px; width: 100%; height: auto;"></a>
 
