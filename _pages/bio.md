@@ -13,14 +13,9 @@ Dr. Mercado Oropeza is a tenure-track assistant professor in the Department of C
 
 ## Profile pictures
 
-If you need a photo of me for advertising an upcoming talk, you can use one of the following.
+If you need a photo of me for advertising an upcoming talk, you can use the following.
 
 Right-click (or long-press on mobile) and select "Save image as" to download.
 
-**Long profile**
-
 [![Long profile photo](/images/26 - Profile 1.jpeg)](/images/26 - Profile 1.jpeg)
 
-**Square profile**
-
-[![Square profile photo](/images/26 - Profile 1 Semi-Square.jpeg)](/images/26 - Profile 1 Semi-Square.jpeg)
