@@ -151,7 +151,7 @@ Obviously I do not eat this way to cancel out my flying; I try to reduce both. F
 
 ## Protein and nutrition
 
-Many people ask me how I get enough protein, which I find funny because this is the least challenging part of being vegan. I typically get 60–90 g a day, mostly from legumes, soy, grains, and nuts, plus the occasional vegan protein bar or shake. 
+Many people ask me how I get enough protein, which I find funny because this is (for me) the least challenging part of being vegan. I typically get 60–90 g a day, mostly from legumes, soy, grains, and nuts, plus the occasional vegan protein bar or shake. 
 
 On nutrition more broadly, the Academy of Nutrition and Dietetics' position is that, in adults, appropriately planned vegetarian and vegan diets can be nutritionally adequate; the paper covers adults who are not pregnant or lactating.<sup><a href="#ref-9">[9]</a></sup> A reliable source of vitamin B12 is of course needed.<sup><a href="#ref-9">[9]</a></sup> I take a daily multivitamin for this that also covers iron, vitamin D (I live in Sweden), and omega-3s.
 
