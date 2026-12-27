@@ -1,4 +1,4 @@
-/* Styles for the /vegan/ page. Colours follow _sass/_variables.scss:
+/* Styles for the /vegan/ page. Colors follow _sass/_variables.scss:
    text #494e52, gray #7a8288, light gray #bdc1c4, lighter gray #f2f3f3. */
 
 .visually-hidden {
@@ -25,6 +25,10 @@
 .vegan-table td {
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
+}
+
+.vegan-table td[colspan] {
+  text-align: center;
 }
 
 .vegan-table tbody th {
@@ -195,4 +199,16 @@
   .vegan-calc__outputs {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+.vegan-figure {
+  margin: 1.5em 0;
+}
+
+.vegan-figure img {
+  display: block;
+  width: 100%;
+  max-width: 42em;
+  height: auto;
+  margin: 0 auto;
 }

@@ -7,6 +7,9 @@
   /* UK estimate, animals per year (Animal Charity Evaluators) */
   var ANIMALS_PER_YEAR = 175;
   var LAND_ANIMALS_PER_YEAR = 20;
+  /* same estimate adjusted for market effects (elasticity) */
+  var ANIMALS_ADJ_LOW = 24;
+  var ANIMALS_ADJ_HIGH = 110;
   /* kg CO2e per Gothenburg - Frankfurt economy round trip */
   var FLIGHT_KG = 300;
 
@@ -16,6 +19,8 @@
     return {
       co2Kg: co2,
       animals: ANIMALS_PER_YEAR * share,
+      animalsLow: ANIMALS_ADJ_LOW * share,
+      animalsHigh: ANIMALS_ADJ_HIGH * share,
       landAnimals: LAND_ANIMALS_PER_YEAR * share,
       flights: co2 / FLIGHT_KG
     };
@@ -39,6 +44,17 @@
     return 'about ' + group(Math.round(n / 5) * 5);
   }
 
+  function formatAnimalRange(low, high) {
+    if (high === 0) { return '0'; }
+    return 'about ' + Math.round(low) + ' to ' + Math.round(high);
+  }
+
+  function formatUpper(animals, land) {
+    if (animals === 0) { return '0 counted one-for-one'; }
+    var r = Math.round(land);
+    return 'up to ' + formatAnimals(animals) + ' counted one-for-one, about ' + r + ' of them land animal' + (r === 1 ? '' : 's');
+  }
+
   function formatLand(n) {
     if (n === 0) { return 'of which 0 land animals'; }
     var r = Math.round(n);
@@ -54,6 +70,8 @@
     compute: compute,
     formatCo2: formatCo2,
     formatAnimals: formatAnimals,
+    formatAnimalRange: formatAnimalRange,
+    formatUpper: formatUpper,
     formatLand: formatLand,
     formatFlights: formatFlights
   };
@@ -79,8 +97,8 @@
       daysOut.textContent = days;
       slider.setAttribute('aria-valuetext', days + (days === 1 ? ' vegan day' : ' vegan days') + ' per week');
       co2.textContent = formatCo2(r.co2Kg);
-      animals.textContent = formatAnimals(r.animals);
-      land.textContent = formatLand(r.landAnimals);
+      animals.textContent = formatAnimalRange(r.animalsLow, r.animalsHigh);
+      land.textContent = formatUpper(r.animals, r.landAnimals);
       flights.textContent = formatFlights(r.flights);
     }
 
