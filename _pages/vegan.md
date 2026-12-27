@@ -1,8 +1,8 @@
 ---
 layout: single
 permalink: /vegan/
-title: "Being vegan"
-excerpt: "The effect of being vegan on the environment, with numbers."
+title: "🌱"
+excerpt: "The effect of being vegan on the environment."
 author_profile: true
 ---
 
