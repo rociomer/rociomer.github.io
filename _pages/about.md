@@ -12,9 +12,12 @@ I am a tenure-track assistant professor in the [Data Science and AI](https://www
 
 Previously, I was a postdoctoral associate in the [Coley group](https://coley.mit.edu/) at MIT, as well as an industrial postdoc in the [Molecular AI team](https://github.com/MolecularAI) at AstraZeneca. Throughout my postdoctoral career, I worked on the development of Generative AI for small molecule drug discovery. Before AstraZeneca, I was a PhD student in Professor Berend Smit’s molecular simulation group at [UC Berkeley](http://www.cchem.berkeley.edu/molsim/) and [EPFL](https://www.epfl.ch/labs/lsmo/) where I worked on materials discovery for carbon capture applications. I received my PhD in Chemistry from UC Berkeley in August 2018, and my BS in Chemistry from Caltech in June 2013.
 
-I am Mexican-American, originally from [Wilmington, California](https://en.wikipedia.org/wiki/Wilmington,_Los_Angeles), but I fell in love with Gothenburg when I moved here for my first postdoc! I am also vegan.
+I am Mexican-American, originally from [Wilmington, California](https://en.wikipedia.org/wiki/Wilmington,_Los_Angeles), but I fell in love with Gothenburg when I moved here for my first postdoc! I am also [vegan](/vegan/).
 
-![24-07-20 - Tjolöholm](/images/24-07-20 - Tjolöholm.jpg)
+<figure>
+  <img src="/images/26-07 - Kungsleden with Cloé.JPG" alt="Rocío and her dog Cloé backpacking on Kungsleden in Swedish Lapland">
+  <figcaption>Me and my dog Cloé backpacking in the Swedish Lapland, enjoying the midnight sun and drinking clean water directly from streams, July 2026.</figcaption>
+</figure>
 
 I can be reached at rocio.mercado [at] chalmers [dot] se or rocio [at] ailab [dot] bio.
 
