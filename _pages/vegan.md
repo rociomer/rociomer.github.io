@@ -12,7 +12,7 @@ I was vegetarian from September 2018 to December 2020, and I have been vegan sin
 
 ## What would a few vegan days a week do?
 
-Eating meat does not have to be all or nothing. Move the slider to see what a given number of vegan days a week would add up to over a year.
+Eating vegan does not have to be all or nothing. Move the slider to see what a given number of vegan days a week would add up to over a year.
 
 <div class="vegan-calc" id="vegan-calc">
   <div class="vegan-calc__inputs">
