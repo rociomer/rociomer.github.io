@@ -47,7 +47,7 @@ Eating meat does not have to be all or nothing. Move the slider to see what a gi
     <div class="vegan-calc__card">
       <div class="vegan-calc__label">Same emissions as <sup><a href="#ref-6">[6]</a></sup></div>
       <div class="vegan-calc__value" id="vegan-flights">about 2.4</div>
-      <div class="vegan-calc__detail">Gothenburg – Frankfurt economy round trips</div>
+      <div class="vegan-calc__detail">Gothenburg–Frankfurt economy round trips</div>
     </div>
   </div>
 
@@ -71,11 +71,11 @@ Eating meat does not have to be all or nothing. Move the slider to see what a gi
       <ul>
         <li>CO<sub>2</sub>e avoided per year = (current diet − 2.47) × 365 × (vegan days ÷ 7). For a medium meat-eater at 7 days: (7.04 − 2.47) × 365 ≈ 1,668 kg.</li>
         <li>Animals per year = 24 to 110 × (vegan days ÷ 7), adjusted for market effects. The upper figure is 175 × (vegan days ÷ 7), and land animals are 20 × (vegan days ÷ 7).<sup><a href="#ref-2">[2]</a></sup></li>
-        <li>Flight equivalent = CO<sub>2</sub>e avoided ÷ 300 kg per Gothenburg – Frankfurt round trip.</li>
+        <li>Flight equivalent = CO<sub>2</sub>e avoided ÷ 300 kg per Gothenburg–Frankfurt round trip.</li>
         <li>The calculator uses 2,000 kcal a day. Results are rounded (to the nearest 10 kg, 0.1 t, whole animal for the range, 5 animals for the upper figure, and 0.1 trips) because the inputs do not support more precision than that.</li>
       </ul>
       <p><strong>My own numbers.</strong> The same daily figures, multiplied by 0.9 for my roughly 1,800 kcal a day and by 365: (7.04 − 4.16) for a vegetarian year and (7.04 − 2.47) for a vegan year. The total covers 28 vegetarian months and 72 vegan months. Animals: 24 to 110 a year adjusted for market effects, or 175 a year one-for-one with about 20 of them land animals, over the same 100 months.<sup><a href="#ref-1">[1]</a>,<a href="#ref-2">[2]</a></sup></p>
-      <p><strong>Flights.</strong> 170 g CO<sub>2</sub>e per passenger-km, the 2017 average for Swedish residents' international air travel: 90 g of CO<sub>2</sub> multiplied by 1.9 to include non-CO<sub>2</sub> effects such as contrails.<sup><a href="#ref-6">[6]</a></sup> The distances are my own great-circle estimates: about 9,000 km Copenhagen – Los Angeles and about 880 km Gothenburg – Frankfurt, each way. The report itself notes that the 1.9 factor is probably an overestimate for short trips,<sup><a href="#ref-6">[6]</a></sup> so the Frankfurt comparison is on the generous side for flying.</p>
+      <p><strong>Flights.</strong> 170 g CO<sub>2</sub>e per passenger-km, the 2017 average for Swedish residents' international air travel: 90 g of CO<sub>2</sub> multiplied by 1.9 to include non-CO<sub>2</sub> effects such as contrails.<sup><a href="#ref-6">[6]</a></sup> The distances are my own great-circle estimates: about 9,000 km Copenhagen–Los Angeles and about 880 km Gothenburg–Frankfurt, each way. The report itself notes that the 1.9 factor is probably an overestimate for short trips,<sup><a href="#ref-6">[6]</a></sup> so the Frankfurt comparison is on the generous side for flying.</p>
     </div>
   </details>
 </div>
@@ -121,12 +121,12 @@ Since September 2018 that comes to about 11 t CO<sub>2</sub>e avoided (as of Dec
 
 <figure class="vegan-figure">
   <img src="/images/vegan-cumulative-emissions.png" alt="Line chart of cumulative diet emissions from September 2018 to the end of 2052. An average UK meat-eater diet reaches about 19 metric tons of CO2e by December 2026 and about 79 metric tons by 2052. My diet reaches about 8 metric tons by December 2026 and about 29 metric tons by 2052. The gap is about 11 metric tons so far and about 50 metric tons by 2052.">
-  <figcaption>Cumulative emissions from what I eat, compared with the same years on an average UK meat-eater diet, both scaled to 1,800 kcal a day.<sup><a href="#ref-1">[1]</a></sup> Solid lines run from September 2018 to December 2026; dashed lines project to the end of 2052, the year I turn 60, assuming my diet and the emissions per diet stay as they are today.</figcaption>
+  <figcaption>Cumulative emissions from what I eat, compared with the same years on an average UK meat-eater diet, both scaled to 1,800 kcal a day.<sup><a href="#ref-1">[1]</a></sup> Solid lines run from September 2018 to December 2026; dashed lines project to the end of 2052, the year I will (hopefully) turn 60, assuming my diet and the emissions per diet stay as they are today. Zero on the vertical axis is September 2018, when I became vegetarian, not my lifetime total. The roughly 26 years before that, from my birth in October 1992, would add about 60 t to both lines at the same meat-eater rate. That is a crude upper estimate, since it applies an adult's intake to my childhood, but it does not change the gap.</figcaption>
 </figure>
 
 If I keep eating this way, the gap grows from about 11 t today to about 50 t by the end of 2052.<sup><a href="#ref-1">[1]</a></sup> The projection is a straight line because it holds everything constant. If food production gets cleaner over those years, the gap may be smaller.
 
-If 100 average UK meat-eaters switched to a vegan diet on 1 January 2027, together they would avoid about 167 t CO<sub>2</sub>e a year, which comes to about 4,300 t by the end of 2052.<sup><a href="#ref-1">[1]</a></sup> In flights, that is about 560 Gothenburg – Frankfurt round trips per passenger each year, or about 14,500 by the end of 2052.<sup><a href="#ref-6">[6]</a></sup> In animals, it is roughly 2,400 to 11,000 a year not bred or caught once market effects are allowed for, or 62,000 to 286,000 by the end of 2052.<sup><a href="#ref-2">[2]</a></sup>
+If 100 average UK meat-eaters switched to a vegan diet on 1 January 2027, together they would avoid about 167 t CO<sub>2</sub>e a year, which comes to about 4,300 t by the end of 2052.<sup><a href="#ref-1">[1]</a></sup> In flights, that is about 560 Gothenburg–Frankfurt round trips per passenger each year, or about 14,500 by the end of 2052.<sup><a href="#ref-6">[6]</a></sup> In animals, it is roughly 2,400 to 11,000 a year not bred or caught once market effects are allowed for, or 62,000 to 286,000 by the end of 2052.<sup><a href="#ref-2">[2]</a></sup>
 
 <figure class="vegan-figure">
   <img src="/images/vegan-100-people-emissions.png" alt="Line chart of the cumulative diet emissions of 100 people from January 2027 to the end of 2052. On an average UK meat-eater diet they reach about 6,700 metric tons of CO2e; on a vegan diet about 2,300 metric tons. The gap at the end of 2052 is about 4,300 metric tons.">
@@ -135,9 +135,9 @@ If 100 average UK meat-eaters switched to a vegan diet on 1 January 2027, togeth
 
 ## Compared with flying
 
-A vegan year for me (~1.5 t CO<sub>2</sub>e) is about half of one economy round trip Copenhagen – Los Angeles (~3.1 t), or about five round trips Gothenburg – Frankfurt (~0.30 t each), counting the flights' non-CO<sub>2</sub> warming effects.<sup><a href="#ref-1">[1]</a>,<a href="#ref-6">[6]</a></sup> Put the other way, the ~11 t so far is roughly 3.6 trips to Los Angeles and back.
+A vegan year for me (~1.5 t CO<sub>2</sub>e) is about half of one economy round trip Copenhagen–Los Angeles (~3.1 t), or about five round trips Gothenburg–Frankfurt (~0.30 t each), counting the flights' non-CO<sub>2</sub> warming effects.<sup><a href="#ref-1">[1]</a>,<a href="#ref-6">[6]</a></sup> Put the other way, the ~11 t so far is roughly 3.6 trips to Los Angeles and back.
 
-So eating this way does not cancel out flying, and I try to reduce both. Flying is the harder of the two in my job, since conferences and invited talks are part of how I share my work and hear about other people's. As a junior faculty member I have managed to keep my schedule to flying less than once per month, which has cost me many excellent opportunities, but it is something that is really important to me and my values.
+Obviously I do not eat this way to cancel out my flying; I try to reduce both. Flying is the harder of the two in my job, since conferences and invited talks are part of how I share my work and hear about other people's. As a junior faculty member I have managed to keep my schedule to flying less than once per month, which has cost me many excellent opportunities, but it is something that is really important to me and my values. But it also means changing my diet is a no-brainer in comparison, even if this also costs me socially (however, if more people were vegan or flexitarian, it would not need to come with a social cost!).
 
 ## What these numbers mean
 

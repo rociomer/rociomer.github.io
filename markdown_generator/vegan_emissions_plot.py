@@ -98,6 +98,8 @@ for series, color, width in [(meat, MUTED_PLUM, 2.4), (mine, DEEP_TEAL, 1.8)]:
 
 ax.axvline(NOW, color=DARK_SLATE, linewidth=0.8, linestyle=":")
 
+ax.text(START + 0.6, 80, "0 = Sept. 2018,\nwhen I became\nvegetarian", fontsize=9.5,
+        color=DARK_SLATE, ha="left", va="top")
 ax.plot([VEGAN], [at(mine, VEGAN)], marker="o", color=DEEP_TEAL, markersize=4.5)
 ax.annotate("vegan from\nJanuary 2021", xy=(VEGAN, at(mine, VEGAN)), xytext=(2019.2, 17),
             fontsize=9.5, color=DARK_SLATE, ha="left", va="bottom",
@@ -125,6 +127,9 @@ fig.savefig("images/vegan-cumulative-emissions.png")
 fig.savefig("images/vegan-cumulative-emissions.pdf")
 
 print({k: round(v, 3) for k, v in T_PER_YEAR.items()})
+BORN = 1992 + 9 / 12             # October 1992
+print("before September 2018 at the meat-eater rate: %.1f years, %.1f t" % (
+    START - BORN, T_PER_YEAR["medium_meat"] * (START - BORN)))
 print("now:  meat %.1f  mine %.1f  gap %.1f" % (at(meat, NOW), at(mine, NOW), gap_now))
 print("2052: meat %.1f  mine %.1f  gap %.1f" % (at(meat, END), at(mine, END), gap_end))
 
