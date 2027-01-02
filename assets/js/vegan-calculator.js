@@ -4,14 +4,13 @@
 
   /* kg CO2e per day at 2,000 kcal (Scarborough et al. 2023, Nature Food) */
   var DIET = { vegan: 2.47, low: 5.37, medium: 7.04, high: 10.24 };
-  /* UK estimate, animals per year (Animal Charity Evaluators) */
-  var ANIMALS_PER_YEAR = 175;
-  var LAND_ANIMALS_PER_YEAR = 20;
-  /* same estimate adjusted for market effects (elasticity) */
-  var ANIMALS_ADJ_LOW = 24;
-  var ANIMALS_ADJ_HIGH = 110;
-  /* kg CO2e per Gothenburg - Frankfurt economy round trip */
-  var FLIGHT_KG = 300;
+  /* Global vertebrate estimate per year, one-for-one (Salazar 2021, ACE) */
+  var ANIMALS_PER_YEAR = 105;
+  var LAND_ANIMALS_PER_YEAR = 12;
+  /* ~75% supply-elasticity adjustment for land meat (Norwood & Lusk 2011) */
+  var LAND_ANIMALS_ADJ_PER_YEAR = 9;
+  /* kg CO2e per Gothenburg - Frankfurt economy round trip (~1,760 km x 127 g/pkm; Larsson & Mansson 2024) */
+  var FLIGHT_KG = 220;
 
   function compute(days, baseline) {
     var share = days / 7;
@@ -19,9 +18,8 @@
     return {
       co2Kg: co2,
       animals: ANIMALS_PER_YEAR * share,
-      animalsLow: ANIMALS_ADJ_LOW * share,
-      animalsHigh: ANIMALS_ADJ_HIGH * share,
       landAnimals: LAND_ANIMALS_PER_YEAR * share,
+      landAnimalsAdj: LAND_ANIMALS_ADJ_PER_YEAR * share,
       flights: co2 / FLIGHT_KG
     };
   }
@@ -44,21 +42,13 @@
     return 'about ' + group(Math.round(n / 5) * 5);
   }
 
-  function formatAnimalRange(low, high) {
-    if (high === 0) { return '0'; }
-    return 'about ' + Math.round(low) + ' to ' + Math.round(high);
-  }
-
-  function formatUpper(animals, land) {
-    if (animals === 0) { return '0 counted one-for-one'; }
+  function formatLandDetail(animals, land, landAdj) {
+    if (animals === 0) { return '0 land animals'; }
     var r = Math.round(land);
-    return 'up to ' + formatAnimals(animals) + ' counted one-for-one, about ' + r + ' of them land animal' + (r === 1 ? '' : 's');
-  }
-
-  function formatLand(n) {
-    if (n === 0) { return 'of which 0 land animals'; }
-    var r = Math.round(n);
-    return 'of which about ' + r + ' land animal' + (r === 1 ? '' : 's');
+    var rAdj = Math.round(landAdj);
+    var noun = r === 1 ? 'land animal' : 'land animals';
+    var adj = r === rAdj ? 'fewer after market effects' : '~' + rAdj + ' after market effects';
+    return 'one-for-one; about ' + r + ' ' + noun + ' (' + adj + '), rest fish';
   }
 
   function formatFlights(n) {
@@ -70,9 +60,7 @@
     compute: compute,
     formatCo2: formatCo2,
     formatAnimals: formatAnimals,
-    formatAnimalRange: formatAnimalRange,
-    formatUpper: formatUpper,
-    formatLand: formatLand,
+    formatLandDetail: formatLandDetail,
     formatFlights: formatFlights
   };
 
@@ -97,8 +85,8 @@
       daysOut.textContent = days;
       slider.setAttribute('aria-valuetext', days + (days === 1 ? ' vegan day' : ' vegan days') + ' per week');
       co2.textContent = formatCo2(r.co2Kg);
-      animals.textContent = formatAnimalRange(r.animalsLow, r.animalsHigh);
-      land.textContent = formatUpper(r.animals, r.landAnimals);
+      animals.textContent = formatAnimals(r.animals);
+      land.textContent = formatLandDetail(r.animals, r.landAnimals, r.landAnimalsAdj);
       flights.textContent = formatFlights(r.flights);
     }
 
